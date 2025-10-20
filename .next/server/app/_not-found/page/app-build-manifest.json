@@ -1,0 +1,12 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/e093f7557abd8407.css",
+      "static/chunks/060f9a97930f3d04.js",
+      "static/chunks/fd2be76e6b40ca47.js",
+      "static/chunks/ce63215e5104088e.js",
+      "static/chunks/569f8ca39997ccda.js",
+      "static/chunks/turbopack-fdb6ceee37da58b3.js"
+    ]
+  }
+}
