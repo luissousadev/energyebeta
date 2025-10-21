@@ -70,6 +70,7 @@ export default function PaymentMethodSelection({ onSelect, onBack }: PaymentMeth
         <button
           className="w-full text-white font-semibold py-4 rounded-xl transition-all hover:shadow-lg hover:scale-[1.02] active:scale-[0.98] shadow-md"
           style={{ backgroundColor: "#00a859" }}
+          onClick={() => onSelect("credit")}
           onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#008f4a")}
           onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#00a859")}
         >
