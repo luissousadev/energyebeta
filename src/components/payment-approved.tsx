@@ -54,7 +54,6 @@ export default function PaymentApproved({ onBack }: PaymentApprovedProps) {
 
         <div className="text-center space-y-2">
           <p className="text-foreground font-medium">Tudo certo! Pagamento no crédito aprovado.</p>
-          <p className="text-foreground font-medium">aprovado.</p>
         </div>
 
         {onBack && (
